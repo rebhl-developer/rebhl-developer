@@ -18,8 +18,8 @@ jonasbuhl@nerdvaerket.dk
 
 ## Dansk
 
-Jeg er GenAI-specialist og bygger **lokal-first AI-software**: agenter, automatisering og analyseplatforme, der korerer pa din egen maskine - med lokale sprogmodeller, godkendelsesgatede vardtojer og nodgler, der forbliver i dit OS keyring.
+Jeg er GenAI-specialist og bygger **lokal-first AI-software**: agenter, automatisering og analyseplatforme, der kører på din egen maskine - med lokale sprogmodeller, godkendelsesgatede værktøjer og nøgler, der forbliver i dit OS-keyring.
 
-Hovedprojektet er **ADA (All Done Automatically)**: en auto-first, selv-evolverende desktop command center til AI-agenter - fra mal til ferdig opgave, med synlige godkendelser hele vejen. Dertil danske webplatforme (hvadkostern.dk, varmeprisen.dk, nerdvaerket.dk) og desktop-audiovardtojer (Sample Mapper, JUCE VST3).
+Hovedprojektet er **ADA (All Done Automatically)**: en auto-first, selv-evolverende desktop command center til AI-agenter - fra mål til færdig opgave, med synlige godkendelser hele vejen. Dertil danske webplatforme (hvadkostern.dk, varmeprisen.dk, nerdvaerket.dk) og desktop-audioværktøjer (Sample Mapper, JUCE VST3).
 
-Jeg udvikler dagligt med AI-agenter som medudviklere - Claude Code, Codex og OpenCode star som co-authors pa hundredvis af commits - og betragter superviseret multi-agent-udvikling som en kernekompetence: godkendelsesgates, observerbarhed and aarlig attribution.
+Jeg udvikler dagligt med AI-agenter som medudviklere - Claude Code, Codex og OpenCode står som co-authors på hundredvis af commits - og betragter superviseret multi-agent-udvikling som en kernekompetence: godkendelsesgates, observerbarhed og ærlig attribution.
